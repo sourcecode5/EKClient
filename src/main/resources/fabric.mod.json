@@ -1,0 +1,39 @@
+{
+    "schemaVersion": 1,
+    "id": "erkuiaclient",
+    "version": "Dev",
+    "name": "ErkuiaClient",
+    "description": "Client for ErkuiaServer",
+    "authors": ["sourcecode5"],
+    "contact": {
+        "homepage": "https://github.com/sourcecode5/ErkuiaClient",
+        "repo": "https://github.com/sourcecode5/ErkuiaClient",
+        "issues": "https://github.com/sourcecode5/ErkuiaClient/issues"
+    },
+    "license": "GPL-3.0",
+    "icon": "assets/erkuiaclient/erkuia_icon.png",
+    "environment": "client",
+    "accessWidener": "erkuiaclient.accesswidener",
+    "mixins": [
+      "mixins.erkuiaclient.json"
+    ],
+    "entrypoints": {
+        "client": [
+            {
+                "adapter": "kotlin",
+                "value": "kr.erkuia.client.ErkuiaClient"
+            }
+        ],
+        "modmenu": [
+            {
+                "adapter": "kotlin",
+                "value": "kr.erkuia.client.modmenu.SettingMenu"
+            }
+        ]
+    },
+    "depends": {
+        "fabricloader": ">=0.16.9",
+        "fabric-language-kotlin": ">=1.10.17+kotlin.1.9.22",
+        "minecraft": "1.21.4"
+    }
+}

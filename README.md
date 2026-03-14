@@ -1,2 +1,3 @@
 # ErkuiaRPG Client
 - only 1.21.4
+- Structure on RendogClient-1.20.4
