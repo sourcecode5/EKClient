@@ -9,7 +9,7 @@ import net.minecraft.network.DisconnectionInfo
 import net.minecraft.text.Text
 
 class ServerJoinHandler: Join {
-    private val erkuiaServerIp = arrayOf("kgcuenscraft.kro.kr", "182.221.162.236:25565", "182.221.162.236")
+    private val erkuiaServerIp = arrayOf("erkuia.kr", "kgcuenscraft.kro.kr", "182.221.162.236:25565", "182.221.162.236")
 
     override fun onPlayReady(handler: ClientPlayNetworkHandler, sender: PacketSender, client: MinecraftClient) {
         val address = handler.serverInfo?.address
